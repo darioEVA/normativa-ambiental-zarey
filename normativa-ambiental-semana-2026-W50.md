@@ -1,6 +1,6 @@
-Archivo de esta semana: https://github.com/darioEVA/normativa-ambiental-zarey/blob/claude/awesome-franklin-lgmeoi/normativa-ambiental-semana-2026-W50.md
+Archivo de esta semana: https://github.com/darioEVA/normativa-ambiental-zarey/blob/claude/awesome-franklin-d11h5c/normativa-ambiental-semana-2026-W50.md
 
-> Nota: el archivo está en la rama de trabajo `claude/awesome-franklin-lgmeoi`. Todavía no está en `main`, así que el link usa esa rama.
+> Nota: el archivo está en la rama de trabajo `claude/awesome-franklin-d11h5c`. Todavía no está en `main`, así que el link usa esa rama. Esta versión retoma el archivo del lunes 07-12, que se guardó en la rama `claude/awesome-franklin-lgmeoi`.
 
 # Revisión normativa ambiental, semana 2026-W50 (7 al 13 de diciembre de 2026)
 
@@ -15,9 +15,10 @@ Semana nueva, iniciada el lunes 07-12-2026. No incluye filas de semanas anterior
 | Diciembre | 03 | Resolución Exenta | 6.792/2026 | Ministerio del Medio Ambiente | https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/03/44615/01/2911854.pdf | Fuente fija | Interés |
 | Diciembre | 04 | Resolución Exenta | 202699101965 | Servicio de Evaluación Ambiental | https://www.redimin.cl/chile-elimina-dos-criterios-de-evaluacion-ambiental-que-podria-cambiar-para-los-grandes-proyectos-mineros | Fuente fija | Interés |
 | Diciembre | 04 | Resolución Exenta | 202699101972 | Servicio de Evaluación Ambiental | https://www.mch.cl/sea-deja-sin-vigencia-dos-criterios-de-evaluacion-ambiental-del-seia/ | Fuente fija | Interés |
-| Diciembre | 02 | Resolución (Medidas Urgentes y Transitorias) | Pendiente | Superintendencia del Medio Ambiente | https://portal.sma.gob.cl/index.php/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-cita-a-declarar-a-representantes-de-la-empresa/ | Fuente fija | Interés |
+| Diciembre | 02 | Resolución Exenta (Medidas Urgentes y Transitorias) | 3.291/2026 | Superintendencia del Medio Ambiente | https://portal.sma.gob.cl/index.php/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-cita-a-declarar-a-representantes-de-la-empresa/ | Fuente fija | Interés |
 | Diciembre | 03 | Resolución (Formulación de cargos) | Pendiente | Superintendencia del Medio Ambiente | https://www.reporteminero.cl/noticia/noticias/2026/12/sma-cargos-cerro-colorado-cierre-tarapaca-mineria | Fuente fija | Interés |
 | Octubre | 16 | Consulta ciudadana (Anteproyecto de norma) | Pendiente | Ministerio del Medio Ambiente | https://consultasciudadanas.mma.gob.cl/portal/consulta/234 | Fuente fija | Interés |
+| Diciembre | 07 | Resolución (Medidas Urgentes y Transitorias) | Pendiente | Superintendencia del Medio Ambiente | https://portal.sma.gob.cl/index.php/sma-dicta-nuevas-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-avanza-con-expediente-de-investigacion/ | Fuente fija | Interés |
 
 ## Detalle de hallazgos
 
@@ -96,6 +97,7 @@ Semana nueva, iniciada el lunes 07-12-2026. No incluye filas de semanas anterior
   - **Vigencia:** Transitoria, según el plazo que fije la resolución (no informado en las fuentes). La SMA anunció que evaluará posibles responsabilidades y sanciones.
   - **Obligación de reporte/plazo:** Reporte diario a la SMA por parte del titular.
 - **Clasificación:** De interés. Es relevante para los clientes mineros (Anglo American / AA Chagres) como señal de fiscalización sobre descargas y contingencias.
+- **Actualización 08-12-2026:** La cobertura de prensa de las nuevas medidas del 07-12 (ver hallazgo 7) identifica esta primera resolución como **Res. Ex. N° 3.291/2026**. Por eso se reemplazó "Pendiente" en la tabla. El número viene de la prensa (Diario Constitucional) y no se verificó en SNIFA.
 - **Verificación cruzada:** Fuente oficial (portal SMA), contrastada con prensa (Emol, DF, Cooperativa, CNN Chile, Reporte Minero). Fecha, organismo y alcance coinciden. No se pudo confirmar el número de resolución.
 - **Confianza:** Media, por ser fuente oficial sin número de norma.
 - **Nota de fecha:** Se emitió el 02-12 y se detectó el 07-12. Se incluye porque es la primera ejecución con archivo semanal y el caso sigue abierto, con actualizaciones al 06-12.
@@ -134,18 +136,66 @@ Semana nueva, iniciada el lunes 07-12-2026. No incluye filas de semanas anterior
 - **Verificación cruzada:** El portal oficial de Consultas Ciudadanas del MMA muestra la consulta como "Activo", y un comunicado en mma.gob.cl anunció su inicio. No hay discrepancias de fechas.
 - **Confianza:** Media, por ser fuente oficial sin número de resolución.
 
+### Ejecución del martes 08-12-2026
+
+#### 7. SMA: nuevas Medidas Urgentes y Transitorias (MUT) a Anglo American Sur, faena Los Bronces (complementan la Res. Ex. N° 3.291/2026)
+
+- **Tipo de norma:** Resolución de la SMA que dicta Medidas Urgentes y Transitorias (art. 3 letra g de la LOSMA)
+- **N° de norma:** N° pendiente de publicación oficial; solo hay comunicado de prensa disponible a la fecha de esta revisión. Se hizo una búsqueda adicional por "SMA resolución exenta medidas urgentes transitorias Anglo American Sur 7 diciembre 2026" sin resultado. La prensa solo cita el número de la resolución original del 02-12 (3.291/2026).
+- **Emisor:** Superintendencia del Medio Ambiente
+- **Fecha:** 07-12-2026
+- **Link:** https://portal.sma.gob.cl/index.php/sma-dicta-nuevas-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-avanza-con-expediente-de-investigacion/
+- **Contenido:**
+  - **Qué establece/obliga:** Es un segundo paquete de MUT que complementa las del 02-12 (hallazgo 4). Se ordena en tres líneas:
+    1. **Extensión del monitoreo y reporte:** el reporte diario de caudales y de caracterización fisicoquímica del agua en la planta de neutralización y en los cinco puntos del río San Francisco debe seguir al menos **siete días corridos después del cese total** de las descargas. También se mantiene el reporte diario de los volúmenes enviados a cada destino dentro de la faena.
+    2. **Programa de vigilancia operacional** de las instalaciones de conducción y tratamiento de soluciones, para prevenir nuevas contingencias.
+    3. **Plan de manejo y control** del sistema de conducción y tratamiento de soluciones, con enfoque preventivo, que debe entregarse en **5 días hábiles**.
+  - **Alcance:** Solo la faena Los Bronces (Lo Barnechea, RM), del titular Anglo American Sur S.A. No alcanza a otras instalaciones del grupo, como la Fundición Chagres. Para los clientes mineros de Zarey sirve como referencia de lo que la SMA exige tras una contingencia con soluciones ácidas: vigilancia operacional formal, plan preventivo y monitoreo que sigue después del cese de la descarga.
+  - **Excepciones:** No aplica.
+  - **Vigencia:** Transitoria. El monitoreo rige hasta al menos 7 días después del cese total de las descargas. La SMA sigue con el expediente de investigación, que lleva cuatro fiscalizaciones, y podría derivar en un procedimiento sancionatorio.
+  - **Obligación de reporte/plazo (para el titular):** reporte diario a la SMA, plan de manejo y control en 5 días hábiles, y acreditación de medidas en un plazo de 3 días hábiles. La prensa menciona este plazo de 3 días, pero no precisa a qué medida corresponde; probablemente es la vigilancia operacional, sin confirmar.
+- **Clasificación:** De interés. Es un precedente de fiscalización para los clientes mineros (Anglo American / AA Chagres) y no genera obligación para otros titulares.
+- **Verificación cruzada:** Hay un comunicado oficial en portal.sma.gob.cl, contrastado con prensa (Diario Financiero, Diario Constitucional, Radio Agricultura, Canal 9, Veredictum, Puranoticia). Fecha, organismo y medidas coinciden. Hay una diferencia menor entre fuentes: unas describen la orden del 07-12 como una resolución nueva y otras como una ampliación de la del 02-12. No se resuelve aquí. No se pudo confirmar el número de la resolución.
+- **Confianza:** Media, por ser fuente oficial sin número de norma.
+- **Nota:** Este hallazgo no estaba registrado. Es un acto distinto y posterior al del hallazgo 4 y se publicó después de la ejecución del 07-12.
+
 ### Descartados en la ronda transversal (no pasan el filtro ZP-027)
 
 - SMA: requerimiento de ingreso al SEIA a dos planteles bovinos en San Rafael y Pelarco (Maule), 06-12-2026. Es del rubro agropecuario, sin relación con los clientes industriales o mineros actuales, y solo hay una fuente de prensa.
 - MMA, programa "Oficina Verde" (acreditaciones en Valparaíso, 07-12-2026): es buena práctica voluntaria y no es normativa.
 - MMA, primera sesión del Comité Operativo Ampliado de la norma secundaria del Lago Vichuquén: el expediente está en etapa inicial y no hay acto normativo nuevo.
+- *(08-12)* Tercer Tribunal Ambiental: anula el Programa de Cumplimiento de Australis Mar (salmonicultura, Puerto Natales), 07-12-2026. Es jurisprudencia y no acto normativo, y es del rubro acuícola, sin relación con los clientes actuales.
+- *(08-12)* SMA: formulación de cargos a la ETFA Ecoingen por mediciones de gases en una fuente industrial de Pudahuel, 26-11-2026. Queda fuera de la ventana de 3 días, afecta solo a una entidad técnica y no es normativa nueva. Se anota como contexto: puede importar si algún cliente contrató a esa ETFA para sus mediciones de emisiones.
+- *(08-12)* Diario Oficial del 07-12 (según el resumen de Veredictum): decreto MTT sobre tarifas del transporte público y Decreto 223 (acuerdo aéreo con Países Bajos). No tienen materia ambiental.
 
 ### Incidencias de la ejecución del 07-12-2026
 
 - **Diario Oficial (diariooficial.interior.gob.cl) y MMA (mma.gob.cl):** no se pudieron cargar directamente. No es un 403 anti-bot: la configuración de red de esta sesión no permite esos dominios (error ENOTFOUND). El motor de búsqueda sí funcionó, así que la revisión se hizo por búsqueda web. **Las ediciones del Diario Oficial del 04, 05 y 07-12-2026 no pudieron revisarse completas.** Puede haber publicaciones no indexadas: hay que reintentar en la próxima ejecución o revisar a mano. Para corregirlo, hay que habilitar esos dominios en la configuración de red del entorno.
 - **SMA, SNIFA y RETC:** se revisaron por búsqueda web, como indica la nota de acceso. No se intentó fetch directo, porque la herramienta de fetch no tiene acceso a dominios .gob.cl en esta sesión.
 
+### Incidencias de la ejecución del 08-12-2026
+
+- **Diario Oficial, MMA, SMA y SNIFA:** se repite la falta de acceso directo (ENOTFOUND), que no es un 403 anti-bot. Esta vez el error alcanza también a dominios de prensa (biobiochile.cl, cnnchile.com, veredictum.cl, resumenoficial.cl): la herramienta de fetch de esta sesión no resuelve dominios fuera de la lista permitida. **No es un problema de la fuente** y no debe leerse como ausencia de novedades. La revisión se hizo por búsqueda web, que sí funcionó. **Las ediciones del Diario Oficial del 04, 05 y 08-12-2026 no se pudieron revisar completas:** solo se vio un resumen de prensa de la edición del 07-12. Hay que reintentarlas o revisarlas a mano. Para corregirlo, hay que habilitar esos dominios en la configuración de red del entorno.
+
 ## Sin novedades hoy en
+
+*Actualizado al 08-12-2026 (ventana del 05 al 08-12)*
+
+- Diario Oficial: no se detectaron normas ambientales nuevas en lo indexado (cobertura parcial, ver incidencias)
+- SMA: sin novedades aparte del hallazgo 7, incluidos sanciones y procedimientos sancionatorios
+- MMA: noticias, sin actos normativos nuevos (la consulta de lagos nor-patagónicos ya está registrada como hallazgo 6)
+- SNIFA: instrucciones y requerimientos de carácter general y programas de fiscalización, sin publicaciones nuevas (la última actualización visible del listado de instrucciones es del 24-02-2026)
+- RETC: reportes y últimas noticias, sin publicaciones nuevas
+- DGA: derechos de agua, extracción y decretos de escasez, sin publicaciones nuevas (los decretos vigentes más recientes son prórrogas de julio a septiembre de 2026)
+- SERNAGEOMIN: cierre de faenas y depósitos de relaves y estériles, sin publicaciones nuevas
+- Contraloría: dictámenes en materia ambiental, minera e hídrica, sin publicaciones nuevas indexadas
+- Episodios críticos y alertas ambientales: no hay declaraciones, porque la temporada de gestión de episodios críticos terminó en septiembre. Tampoco se detectaron episodios en Quintero-Puchuncaví-Concón ni en Catemu.
+- Ronda transversal (Seremi MMA Valparaíso, Congreso y normas de emisión para minería e industria): no hubo hallazgos que pasen el filtro
+
+Las fuentes semanales (SEA, banners MMA, consultas y expedientes) no corresponden hoy porque es martes, y las mensuales tampoco.
+
+*Registro del 07-12-2026:*
+
 
 - SNIFA: instrucciones generales, requerimientos de carácter general y programas de fiscalización (sin publicaciones nuevas detectadas)
 - RETC: reportes y últimas noticias (sin publicaciones nuevas, aparte del canal de declaración REP del hallazgo 1)
@@ -160,15 +210,15 @@ Las fuentes mensuales (INN, ISO 14001/50001) no corresponden hoy, porque el prim
 
 ## Gestión de vencimientos
 
-- Hallazgo 6 (consulta de lagos nor-patagónicos): plazo abierto hasta el 13-01-2027.
+- Hallazgo 6 (consulta de lagos nor-patagónicos): plazo abierto hasta el 13-01-2027, sin vencer al 08-12-2026.
 - No hay otros proyectos de ley ni consultas con plazo registrados esta semana.
 
 ## Resumen de la semana
 
-*Actualizado al 07-12-2026*
+*Actualizado al 08-12-2026*
 
 - Total Aplicable: **0**
-- Total De interés: **6**
+- Total De interés: **7** (6 del 07-12 y 1 del 08-12)
 - Pendientes de validación del Jefe de Gestión Ambiental: **1** (hallazgo 1, REP, que puede pasar a Aplicable)
 - Hallazgos con confianza Baja que requieren verificación manual prioritaria: **0**
 
