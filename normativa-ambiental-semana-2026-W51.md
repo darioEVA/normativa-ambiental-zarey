@@ -1,10 +1,10 @@
-Archivo de esta semana: https://github.com/darioEVA/normativa-ambiental-zarey/blob/claude/awesome-franklin-e74l0u/normativa-ambiental-semana-2026-W51.md
+Archivo de esta semana: https://github.com/darioEVA/normativa-ambiental-zarey/blob/claude/awesome-franklin-khara8/normativa-ambiental-semana-2026-W51.md
 
 # Revisión normativa ambiental: semana 2026-W51 (14 al 20 de diciembre de 2026)
 
 Procedimiento ZP-027 "Servicio de Identificación de Normativa Aplicable a Clientes" (Zarey Consultores), ámbito **Medio Ambiente**.
 
-> Nota: cada ejecución de esta rutina guarda el archivo en su propia rama de trabajo autorizada. La ejecución del lunes 14-12 lo guardó en `claude/awesome-franklin-wo2ey3`. La del martes 15-12 partió de esa versión y lo guarda en `claude/awesome-franklin-e74l0u`, que es la versión acumulada más reciente. Por eso el link apunta a esa rama y no a `main`. Si se fusiona a `main`, la ruta pasa a ser `.../blob/main/normativa-ambiental-semana-2026-W51.md`.
+> Nota: cada ejecución de esta rutina guarda el archivo en su propia rama de trabajo autorizada. La ejecución del lunes 14-12 lo guardó en `claude/awesome-franklin-wo2ey3`. La del martes 15-12 lo guardó en `claude/awesome-franklin-e74l0u`. La del miércoles 16-12 partió de esa versión y lo guarda en `claude/awesome-franklin-khara8`, que es la versión acumulada más reciente. Por eso el link apunta a esa rama y no a `main`. Si se fusiona a `main`, la ruta pasa a ser `.../blob/main/normativa-ambiental-semana-2026-W51.md`.
 
 ## Tabla resumen acumulada de la semana
 
@@ -16,6 +16,7 @@ Procedimiento ZP-027 "Servicio de Identificación de Normativa Aplicable a Clien
 | Diciembre | 10 | Resolución Exenta | 3.352 | Superintendencia del Medio Ambiente | https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/10/44620/01/2914882.pdf | Fuente fija | Interés |
 | Diciembre | 9 | Resolución Exenta | Pendiente | Ministerio del Medio Ambiente | https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2914542.pdf | Fuente fija | Interés |
 | Diciembre | 9 | Resolución Exenta | 6.790 | Ministerio del Medio Ambiente | https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2914548.pdf | Fuente fija | Interés |
+| Diciembre | 3 | Resolución Exenta | 6.792 | Ministerio del Medio Ambiente | https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/03/44615/01/2911854.pdf | Fuente fija | Interés |
 | Diciembre | 4 | Resolución Exenta | Pendiente | Servicio de Evaluación Ambiental | https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/04/44616/01/2913340.pdf | Fuente fija | Interés |
 
 ## Detalle de hallazgos
@@ -163,6 +164,55 @@ Procedimiento ZP-027 "Servicio de Identificación de Normativa Aplicable a Clien
   - No hay discrepancias.
 - **Confianza: Media.** El acto está en la fuente oficial con número, pero no hubo confirmación independiente en prensa ni se pudo abrir el texto completo.
 
+### Ejecución del miércoles 16-12-2026
+
+#### 8. MMA requiere a los productores de productos prioritarios (Ley REP) informar lo introducido al mercado en 2025 (Res. Ex. N° 6.792/2026)
+
+- **Tipo de norma:** Resolución Exenta (requerimiento de información, art. 13 de la Ley 20.920)
+- **N° de norma:** 6.792 (fechada el 26-11-2026)
+- **Emisor:** Ministerio del Medio Ambiente
+- **Fecha de publicación:** 03-12-2026 (Diario Oficial N° 44.615, CVE 2911854)
+- **Link:** https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/03/44615/01/2911854.pdf (contexto: https://mma.gob.cl/ministerio-del-medio-ambiente-inicia-periodo-de-declaracion-rep-2026/)
+- **Contenido:**
+  - **Qué establece/obliga:** obliga a toda empresa que sea "productor" de un producto prioritario de la Ley REP a declarar la **cantidad de esos productos que introdujo al mercado nacional durante 2025**, es decir, lo que fabricó, importó para uso propio o vendió en Chile bajo marca propia. Los productos incluyen envases y embalajes, aceites lubricantes, pilas, aparatos eléctricos y electrónicos, baterías, diarios, periódicos y revistas, textiles y, según la mayoría de las fuentes, neumáticos (ver discrepancia). La declaración no se refiere a residuos reciclados en 2026, sino a los productos puestos en el mercado en 2025.
+  - **Alcance:** nacional. La declaración se hace **por empresa, no por establecimiento**. Para la cartera de Zarey es relevante si algún cliente **importa directamente** productos prioritarios para su propio consumo, por ejemplo neumáticos mineros, aceites lubricantes, baterías o equipos eléctricos. Las empresas mineras e industriales que importan estos insumos suelen calificar como productores aunque no los vendan.
+  - **Excepciones:** no se pudo leer el texto completo. Normalmente quedan fuera quienes compran los productos a un distribuidor nacional, porque en ese caso el productor es el importador o fabricante. No se confirmó si la resolución fija umbrales de exención.
+  - **Vigencia:** desde su publicación (03-12-2026).
+  - **Obligación de reporte/plazo:** declaración en la **Ventanilla Única del RETC**, módulo "Sistema Sectorial REP – Productor". **Plazo: 31-12-2026**, según la SEREMI del Medio Ambiente de Ñuble (07-12-2026) y los resúmenes de la resolución. Quedan **15 días corridos** desde esta revisión. No cumplir el requerimiento puede ser sancionado por la SMA bajo la Ley REP.
+- **Clasificación:** De interés, **para validación prioritaria del Jefe de Gestión Ambiental por el plazo del 31-12-2026**. Pasa a **Aplicable** para cada cliente que importe directamente productos prioritarios. Se recomienda confirmar hoy con AA Chagres, Ventanas y RHONA si importan neumáticos, lubricantes, baterías o equipos eléctricos y, si es así, si ya están registrados como productores en la Ventanilla Única.
+- **Origen:** fuente fija (Diario Oficial y RETC/MMA).
+- **Nota de fecha:** se publicó el 03-12, 13 días antes de esta revisión y fuera de la ventana nominal de 3 días. El archivo de la semana W50 la mencionó como "fuera de la ventana y sin validar", pero nunca se registró como hallazgo. Se incluye ahora porque es la primera vez que se registra y porque su plazo vence dentro de esta quincena.
+- **Verificación cruzada:**
+  - Fuente oficial: el PDF del Diario Oficial (CVE 2911854, edición del 03-12-2026) aparece indexado como requerimiento del MMA a productores de productos prioritarios para informar vía RETC. El MMA publicó en su sitio la noticia del inicio del período de declaración REP 2026, y la SEREMI de Ñuble emitió un llamado a declarar.
+  - Prensa y estudios jurídicos: País Circular, Carey y Radio Contacto (07-12-2026) coinciden en el emisor, el objeto (productos introducidos al mercado en 2025), el canal (Ventanilla Única del RETC) y el plazo del 31-12-2026.
+  - El N° 6.792 y la fecha del 26-11-2026 aparecen en resúmenes de la resolución (leyrep.cl y otros), pero no se pudieron leer en el texto oficial porque el Diario Oficial no es accesible desde este entorno. Es coherente con la Res. Ex. 6.790, también fechada el 26-11-2026 (hallazgo 7).
+  - **Discrepancia:** leyrep.cl indica que los neumáticos quedan excluidos de este requerimiento, mientras otras fuentes los incluyen. Además, un anuncio previo del MMA señalaba que las fechas exactas del período se fijarían por una resolución posterior. No se resolvió: hay que verificarlo en el texto oficial.
+- **Confianza: Media.** Está en una fuente oficial y la prensa coincide en el plazo, pero el número no se pudo leer en el texto oficial y hay una discrepancia sobre los neumáticos.
+
+## Incidencias de la ejecución del 16-12-2026
+
+- **El acceso directo por URL (fetch) sigue sin estar disponible.** El intento de abrir el índice del Diario Oficial del 16-12-2026 volvió a fallar con `ENOTFOUND`. Es un fallo de configuración de red del entorno, no un bloqueo anti-bot de la fuente. Toda la revisión se hizo con búsqueda web. **Acción pendiente:** permitir los dominios listados en las incidencias del 14-12 en la política de red del entorno.
+- **SMA, SNIFA y RETC:** se revisaron con búsqueda web. No se intentó el fetch de respaldo, porque el fetch no funciona en este entorno.
+- **Gestión de vencimientos:** no hay proyectos de ley ni consultas ciudadanas con plazo vencido al 16-12-2026. Siguen abiertos los plazos estimados de los hallazgos 4 y 7 (alrededor del 30-12-2026) y el plazo del hallazgo 8 (31-12-2026).
+- **Descartados o en seguimiento (filtro ZP-027):**
+  - **Los Bronces (Anglo American Sur), descargas al estero San Francisco y al río Mapocho.** Sigue sin ser normativa. Según La Tercera, Emol, DF y REDIMIN (14 y 15-12), la SMA detectó una nueva descarga y el Ministerio Público abrió una causa penal. La SMA anunciará su decisión sobre la responsabilidad de la empresa a inicios de la semana del 21-12. El superintendente indicó que, si los cargos son graves o gravísimos, las sanciones posibles incluyen la revocación de la RCA, la clausura o multas de hasta 10.000 UTA. Se mantiene en seguimiento como precedente para los clientes mineros.
+  - **Formulación de cargos a la ETFA Ecoingen** (SMA, 07-12): es fiscalización individual, está fuera de la ventana y no tiene relevancia normativa para los clientes.
+  - **Alertas de calor y de incendios forestales (SENAPRED, 14 y 15-12):** no son episodios críticos de calidad del aire ni normativa ambiental.
+
+## Sin novedades hoy (16-12-2026) en
+
+- **Diario Oficial:** no se encontraron publicaciones ambientales nuevas indexadas de las ediciones del 14, 15 y 16-12. La indexación de las ediciones recientes podría ser incompleta y conviene revisarlas manualmente.
+- **SMA** (portal, sanciones y procedimientos sancionatorios): no hay formulaciones de cargos ni sanciones nuevas relevantes en la ventana del 13 al 16-12. Ver la nota sobre Los Bronces.
+- **SNIFA** (instrucciones generales y programas de fiscalización): sin novedades.
+- **RETC** (últimas noticias y reportes): sin publicaciones nuevas, aparte del período de declaración REP asociado al hallazgo 8.
+- **MMA, noticias:** sin novedades normativas nuevas en la ventana.
+- **SERNAGEOMIN** (relaves, cierre de faenas, depósitos de estériles): sin resoluciones nuevas.
+- **DGA** (derechos de agua, extracción, decretos de escasez hídrica): sin publicaciones nuevas en la ventana.
+- **Contraloría** (dictámenes en materia ambiental, minera o hídrica): sin publicaciones nuevas en la ventana.
+- **Episodios críticos y alertas ambientales:** sin declaraciones del 13 al 16-12, fuera de la temporada de Gestión de Episodios Críticos.
+- **Ronda transversal** (SEREMI, Delegaciones, PPDA Concón-Quintero-Puchuncaví, proyectos de ley ambientales en el Senado): ningún hallazgo nuevo pasó el filtro de relevancia.
+- **Fuentes semanales:** no corresponden hoy, porque es miércoles. **Fuentes mensuales:** tampoco corresponden.
+
 ## Incidencias de la ejecución del 15-12-2026
 
 - **El acceso directo por URL (fetch) sigue sin estar disponible.** El intento de abrir el PDF del Diario Oficial (CVE 2914882) volvió a fallar con `ENOTFOUND`, igual que el lunes. Es un fallo de configuración de red del entorno, no un bloqueo anti-bot de la fuente. Toda la revisión se hizo con búsqueda web. **Acción pendiente:** permitir en la política de red del entorno los dominios listados en las incidencias del 14-12.
@@ -208,14 +258,16 @@ Procedimiento ZP-027 "Servicio de Identificación de Normativa Aplicable a Clien
 
 ## Resumen de la semana
 
-*(Actualizado: martes 15-12-2026)*
+*(Actualizado: miércoles 16-12-2026)*
 
 | Indicador | Total |
 |---|---|
 | Hallazgos Aplicable | 0 |
-| Hallazgos De interés | 7 |
-| Pendientes de validación del Jefe de Gestión Ambiental | 7 (incluye 1 con Confianza Baja: decreto de luminosidad artificial) |
+| Hallazgos De interés | 8 |
+| Pendientes de validación del Jefe de Gestión Ambiental | 8 |
 
-Por día de ejecución: lunes 14-12, 5 hallazgos (1 al 5); martes 15-12, 2 hallazgos (6 y 7).
+Por día de ejecución: lunes 14-12, 5 hallazgos (1 al 5); martes 15-12, 2 hallazgos (6 y 7); miércoles 16-12, 1 hallazgo (8).
+
+De los 8 pendientes, 1 tiene Confianza Baja (hallazgo 2, decreto de luminosidad artificial) y 1 es prioritario por plazo (hallazgo 8, declaración REP, vence el 31-12-2026).
 
 > Hallazgos marcados como 'De interés' con duda de aplicabilidad requieren validación del Jefe de Gestión Ambiental antes de comunicarse como aplicables a clientes.
