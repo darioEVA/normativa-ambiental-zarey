@@ -183,6 +183,7 @@ Archivo semanal acumulativo, creado el lunes 21-12-2026 (inicio de semana). La r
 ## Incidencias de la ejecución del 22-12-2026
 
 - **El acceso directo a páginas sigue sin funcionar.** Fallaron el Diario Oficial y el sitio de control google.com, ambos por resolución DNS (`ENOTFOUND`). Es una restricción de red del entorno, no un bloqueo de las fuentes. **No equivale a ausencia de novedades.** Los hallazgos se basan en extractos de búsqueda web, no en la lectura de los documentos completos.
+- **Boletín por correo no enviado.** El conector de Microsoft 365 no tiene el permiso `Mail.Send`; un administrador de la organización debe otorgarlo. Slack tampoco está disponible. El resumen se envió como notificación de la rutina.
 - **Revisión manual recomendada:** Diario Oficial del 19, 21 y 22-12-2026, en especial por la publicación de la alerta sanitaria.
 - **Vencimientos:** no hay consultas ciudadanas vencidas en esta semana. La información pública del DS 4/2023 (hallazgo 1) sigue abierta hasta el 21-01-2027.
 
