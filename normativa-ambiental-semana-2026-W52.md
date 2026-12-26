@@ -1,10 +1,10 @@
-Archivo de esta semana: https://github.com/darioEVA/normativa-ambiental-zarey/blob/claude/awesome-franklin-i3rmm1/normativa-ambiental-semana-2026-W52.md
+Archivo de esta semana: https://github.com/darioEVA/normativa-ambiental-zarey/blob/claude/awesome-franklin-uvzhd8/normativa-ambiental-semana-2026-W52.md
 
 # Revisión de normativa ambiental — ZP-027 — Semana 2026-W52 (21 al 27 de diciembre de 2026)
 
 Archivo semanal acumulativo, creado el lunes 21-12-2026 (inicio de semana). La revisión se hace según el procedimiento ZP-027 "Servicio de Identificación de Normativa Aplicable a Clientes", ámbito ambiental.
 
-> Nota de rama: el archivo está en la rama de trabajo `claude/awesome-franklin-i3rmm1`, no en `main`. El link de arriba apunta a esa rama. Si se fusiona a `main`, el link pasa a ser `.../blob/main/normativa-ambiental-semana-2026-W52.md`.
+> Nota de rama: el archivo está en la rama de trabajo `claude/awesome-franklin-uvzhd8`, no en `main`. El link de arriba apunta a esa rama. Si se fusiona a `main`, el link pasa a ser `.../blob/main/normativa-ambiental-semana-2026-W52.md`.
 
 ## Tabla resumen acumulada de la semana
 
@@ -27,6 +27,7 @@ Archivo semanal acumulativo, creado el lunes 21-12-2026 (inicio de semana). La r
 | Diciembre | 24 | Medida sanitaria preventiva | Pendiente | Ministerio de Salud | https://www.minsal.cl/minsal-prohibe-venta-de-lechugas-regadas-con-agua-del-rio-mapocho-como-medida-preventiva-y-autoriza-la-apertura-de-la-bocatoma-mallarauco/ | Ronda transversal | Interés |
 | Diciembre | 21 | Resolución sancionatoria | Pendiente | Superintendencia del Medio Ambiente | https://portal.sma.gob.cl/index.php/sma-sanciona-a-movitex-construccion-spa-con-multa-de-mas-de-1-132-millones-por-elusion-al-seia-en-extraccion-de-aridos-en-ancud/ | Fuente fija | Interés |
 | Diciembre | 23 | Formulación de cargos | Pendiente | Superintendencia del Medio Ambiente | https://portal.sma.gob.cl/index.php/sma-formula-cargos-por-falta-de-mantencion-de-un-tranque-de-almacenamiento-de-agua-en-casablanca/ | Fuente fija | Interés |
+| Diciembre | 25 | Levantamiento de medida | Pendiente | Ministerio de Salud y Ministerio de Obras Públicas | https://www.emol.com/noticias/Nacional/2026/12/25/1220993/gobierno-anuncia-apertura-bocatomas-riego.html | Ronda transversal | Interés |
 
 ## Detalle de hallazgos
 
@@ -72,6 +73,7 @@ Archivo semanal acumulativo, creado el lunes 21-12-2026 (inicio de semana). La r
   - **Actualización 23-12-2026:** el Tribunal publicó el 22-12 la resolución con sus fundamentos. Según la prensa, señala que las alternativas para evitar el vertido resultaron insuficientes y que la SMA puede pedir la renovación si persisten las condiciones. El Dínamo (22-12) informa que la SMA pedirá extender la medida; no se encontró una solicitud presentada. El número de la resolución de la SMA sigue sin aparecer.
   - **Actualización 24-12-2026:** la SMA rechazó el 23-12 la solicitud de aclaración de la empresa (hallazgo 11) y SERNAGEOMIN dictó una clausura propia, sin fecha de término (hallazgo 10). Por eso, el fin de los 10 días no permite por sí solo reanudar la producción. No se encontró una solicitud de renovación presentada.
   - **Actualización 25-12-2026:** según el subsecretario del Medio Ambiente, citado por DF, la medida vence el **lunes 28-12-2026** y la SMA pedirá su prórroga mientras no se resuelva la crisis. Diario Estrategia también indica el 28-12. Reemplaza el cálculo propio del 29-12. No se encontró la solicitud de prórroga presentada.
+  - **Actualización 26-12-2026:** la SMA pidió al Segundo Tribunal Ambiental renovar la paralización por hasta **30 días corridos**, porque estima que la empresa no ha dado garantías suficientes (La Tercera, Cooperativa y The Clinic, 26-12). No se encontró la decisión del Tribunal. La medida vigente vence el **lunes 28-12-2026**; BioBioChile menciona el 29. Además, El Mostrador identifica la orden de la SMA como **Res. Exenta N° 3473** del 19-12-2026, y un escrito de un tercero en el expediente SNIFA la cita con el mismo número y fecha. No se pudo abrir la resolución, por lo que la tabla mantiene "Pendiente" y la confianza sigue en Media.
   - **Obligación de reporte/plazo:** solo para la empresa. No se encontró un plazo de reporte específico.
 - **Clasificación:** De interés — ALTA PRIORIDAD DE VALIDACIÓN. No crea obligaciones directas para otros titulares. Para el cliente AA Chagres conviene confirmar dos puntos: si comparte titular con la faena y si la detención afecta su abastecimiento de concentrado.
 - **Verificación cruzada:** la nota del Segundo Tribunal Ambiental confirma la fecha, los 10 días corridos, el alcance y las excepciones. La Tercera, Pauta, MCH, 24 Horas y Diario Constitucional coinciden. Los fundamentos de la resolución judicial no aparecen publicados.
@@ -93,6 +95,7 @@ Archivo semanal acumulativo, creado el lunes 21-12-2026 (inicio de semana). La r
   - **Actualización 23-12-2026:** no se encontró confirmación de reapertura de las bocatomas. El ministro de Agricultura planteó el 22-12 que podrían reabrirse el miércoles 23 según las muestras, mientras que Salud señaló que no la autorizará sin certeza de que el agua es inocua para riego. **Discrepancia** entre autoridades, sin resolver.
   - **Actualización 24-12-2026:** no se encontró ningún anuncio de reapertura. Según la prensa del 23-12, Salud mantiene cerradas las bocatomas hasta que mejore la calidad del agua y no hay fecha definida.
   - **Actualización 25-12-2026:** el 24-12 se autorizó reabrir **solo la bocatoma del canal Mallarauco**, tras cuatro días seguidos con metales bajo la norma de riego. Según el reporte de gob.cl, las otras 18 siguen cerradas, con mediciones dos veces al día. No se encontró una resolución de la DGA que modifique la N° 2.425.
+  - **Actualización 26-12-2026:** el Gobierno anunció el 25-12 la reapertura de **todas** las bocatomas (hallazgo 18). No se encontró una resolución de la DGA que deje sin efecto la N° 2.425; conviene confirmarlo antes de volver a captar.
   - **Obligación de reporte/plazo:** cumplimiento inmediato desde la notificación. No se identificó una obligación de reporte.
 - **Clasificación:** De interés — ALTA PRIORIDAD DE VALIDACIÓN. **Pasa a ser Aplicable** para cualquier cliente que capte o reciba agua del San Francisco, del Mapocho o de sus canales. No hay detalle de ubicación de los clientes para resolverlo aquí.
 - **Verificación cruzada:** el comunicado de la DGA entrega número, fecha, destinatarios y vigencia. Portal Agro Chile (20-12) coincide y La Tercera confirma el cierre de las 19 bocatomas. Sin discrepancias.
@@ -112,6 +115,7 @@ Archivo semanal acumulativo, creado el lunes 21-12-2026 (inicio de semana). La r
   - **Excepciones:** no se encontraron.
   - **Vigencia:** no confirmada. Las autoridades de Agricultura señalaron que el riego sigue suspendido hasta tener nuevos análisis.
   - **Actualización 25-12-2026:** Salud autorizó el 24-12 el uso de la bocatoma Mallarauco (ver hallazgo 3). No se encontró si la autorización modifica formalmente estas resoluciones.
+  - **Actualización 26-12-2026:** con el anuncio de reapertura total (hallazgo 18), Salud considera el agua apta para riego. No se encontró un acto que deje sin efecto estas resoluciones.
   - **Obligación de reporte/plazo:** no identificada.
 - **Clasificación:** De interés — ALTA PRIORIDAD DE VALIDACIÓN. Sería Aplicable a clientes que usen esas aguas.
 - **Verificación cruzada:** el comunicado oficial de la DGA cita ambas resoluciones como fundamento. Portal Agro Chile y Portal Red Salud describen el mismo contenido.
@@ -130,6 +134,7 @@ Archivo semanal acumulativo, creado el lunes 21-12-2026 (inicio de semana). La r
   - **Alcance:** todas las comunas de la Región Metropolitana.
   - **Excepciones:** no aplica.
   - **Vigencia:** 10 días, según Cooperativa. Otras fuentes no indican plazo.
+  - **Actualización 26-12-2026:** la subsecretaria de Salud informó el 25-12 que la alerta se mantiene. No se encontró una prórroga.
   - **Obligación de reporte/plazo:** ninguna identificada para titulares. Es esperable más fiscalización y muestreo.
 - **Clasificación:** De interés — ALTA PRIORIDAD DE VALIDACIÓN.
 - **Verificación cruzada:** El Mostrador, CNN Chile, Cooperativa, TVN y Emol coinciden en la fecha, el territorio y la causa. **Discrepancia:** unas fuentes atribuyen el acto al Ministerio y otras a la SEREMI. No se encontró el acto en sitios oficiales ni en el Diario Oficial.
@@ -349,6 +354,7 @@ Archivo semanal acumulativo, creado el lunes 21-12-2026 (inicio de semana). La r
   - **Alcance:** agricultores que riegan lechugas por surcos en la cuenca del Mapocho. No se encontró una lista de comunas.
   - **Excepciones:** otras hortalizas y cultivos regados con pozos profundos.
   - **Vigencia:** desde el 24-12-2026; no se encontró fecha de término.
+  - **Actualización 26-12-2026:** la restricción a las lechugas sigue tras la reapertura de las bocatomas. Las autoridades esperan nuevos análisis para decidir si la levantan o la extienden. Agricultura identificó 36 productores, con 18 hectáreas en total. Varios medios hablan ahora de "prohibición", pero no se encontró la resolución, por lo que la confianza sigue en Baja.
   - **Obligación de reporte/plazo:** ninguna identificada.
 - **Clasificación:** De interés — ALTA PRIORIDAD DE VALIDACIÓN. No recae en clientes industriales, salvo que tengan actividad agrícola en la zona. Se registra porque muestra que el riego con esas aguas sigue bajo control.
 - **Verificación cruzada:** **Discrepancia sobre su carácter obligatorio:** el título del comunicado del Minsal dice que "prohíbe" la venta, pero La Tercera, CNN Chile, BioBioChile y Cooperativa informan que la ministra pidió no comercializar. La SNA pidió al Gobierno aclarar el alcance. También difiere el total de muestras (11 o 12).
@@ -390,7 +396,58 @@ Archivo semanal acumulativo, creado el lunes 21-12-2026 (inicio de semana). La r
 - **Verificación cruzada:** el portal de la SMA y Diario Estrategia coinciden, pero el segundo reproduce el comunicado y no es un contraste independiente.
 - **Confianza:** Media. Fuente oficial, sin número verificable.
 
-## Sin novedades hoy en: (ejecución del 25-12-2026, feriado)
+### Ejecución del sábado 26-12-2026 (ventana revisada: 23 al 26 de diciembre de 2026)
+
+> Las novedades sobre actos ya registrados están como "Actualización 26-12-2026" en los hallazgos 2, 3, 4, 5 y 15.
+
+#### 18. Ministerio de Salud y MOP — Reapertura de todas las bocatomas de riego del Mapocho — ALTA PRIORIDAD DE VALIDACIÓN
+
+- **Tipo de norma:** Levantamiento de medida, anunciado por la ministra de Salud. No se pudo confirmar qué acto formal lo contiene.
+- **N° de norma:** N° pendiente de publicación oficial — solo comunicado de prensa disponible a la fecha de esta revisión. Se buscó una resolución en los sitios de la DGA, MOP, Minsal y gob.cl, sin resultado.
+- **Ministerio/Servicio:** Ministerio de Salud, que instruyó la apertura al Ministerio de Obras Públicas
+- **Fecha:** 25-12-2026, anunciado en la noche
+- **Link:** https://www.emol.com/noticias/Nacional/2026/12/25/1220993/gobierno-anuncia-apertura-bocatomas-riego.html
+- **Origen:** Ronda transversal
+- **Contenido:**
+  - **Qué establece:** autoriza abrir las bocatomas que seguían cerradas desde el 19-12, porque las mediciones indican que el agua es apta para riego. Se suma a la del canal Mallarauco, abierta el 24-12.
+  - **Alcance:** las 19 bocatomas de riego del Mapocho en la Región Metropolitana. El anuncio se refiere solo al riego; no se encontró mención a usos industriales ni a las bocatomas de la provincia de San Antonio.
+  - **Excepciones:** sigue restringida la venta de lechugas regadas por canales y surcos con agua del Mapocho (hallazgo 15).
+  - **Vigencia:** desde el anuncio del 25-12-2026. Se revisará si hay nuevos derrames desde Los Bronces. No se confirmó la fecha en que cada bocatoma vuelve a operar.
+  - **Obligación de reporte/plazo:** ninguna identificada para usuarios. La autoridad mantiene dos muestreos diarios por bocatoma.
+- **Clasificación:** De interés — ALTA PRIORIDAD DE VALIDACIÓN. Interesa a clientes que capten o reciban agua del Mapocho o de sus canales. Antes de comunicarles que pueden volver a captar, conviene confirmar con la DGA el estado de la Res. Exenta N° 2.425.
+- **Verificación cruzada:** Emol, La Tercera, Cooperativa, BioBioChile y Meganoticias coinciden en la fecha, el alcance y la restricción a las lechugas. La búsqueda en sitios oficiales solo encontró el comunicado del 24-12, que mantenía 18 bocatomas cerradas; es anterior al anuncio.
+- **Confianza:** Media.
+
+## Sin novedades hoy en: (ejecución del 26-12-2026)
+
+- **Diario Oficial:** sin normas ambientales *encontradas*. De la edición del 26-12 solo se vio un resumen de terceros (Veredictum), que destaca una resolución de Subtel sin contenido ambiental. Las ediciones del 19, 21, 22 y 23-12 y la ordinaria del 24-12 siguen sin aparecer, por lo que **no se puede afirmar que no haya novedades**.
+- **SMA:** sin sanciones ni cargos nuevos encontrados, aparte de la actualización del hallazgo 2.
+- **SNIFA** (instrucciones generales, programas de fiscalización): sin publicaciones nuevas encontradas. Tampoco aparecen los programas de fiscalización 2027.
+- **RETC** (noticias, reportes): sin publicaciones nuevas encontradas.
+- **MMA:** sin normas ni consultas nuevas encontradas.
+- **SERNAGEOMIN:** sin actos nuevos encontrados. La clausura de Los Bronces sigue vigente (hallazgo 10).
+- **DGA:** sin resoluciones nuevas ni decretos de escasez hídrica encontrados.
+- **Contraloría:** sin dictámenes nuevos encontrados.
+- **Calidad del aire** (Concón, Quintero, Puchuncaví, Catemu): sin episodios ni alertas encontrados para estas fechas.
+- Fuentes semanales y mensuales: no corresponden hoy (sábado; no es el primer día hábil del mes).
+
+**Descartados por el filtro ZP-027:**
+
+- Sentencia del Segundo Tribunal Ambiental que rechaza tres reclamaciones contra la aprobación ambiental de Planta Pullalli (La Ligua): informada el 18-12-2026, fuera de la ventana, y solo afecta a ese proyecto.
+
+## Incidencias de la ejecución del 26-12-2026
+
+- **El acceso directo a páginas sigue sin funcionar.** Fallaron el Diario Oficial, SMA, SERNAGEOMIN, MMA, DGA y el sitio de control google.com. El proxy del entorno rechaza estos dominios porque no están permitidos en su configuración de red. No es un bloqueo de las fuentes y **no equivale a ausencia de novedades**. Los hallazgos se basan en extractos de búsqueda web, no en los documentos completos.
+- **Revisión manual recomendada:** Diario Oficial del 19 al 26-12-2026.
+- **Vencimientos próximos:**
+  - 28-12-2026: fin de la paralización de la SMA (hallazgo 2); renovación pedida, sin decisión encontrada.
+  - En torno al 29-12-2026: fin de la alerta sanitaria de la RM (hallazgo 5), cálculo propio.
+  - 31-12-2026: declaración REP de productos prioritarios (Res. Ex. 6.792, semana W51). No se encontró prórroga.
+  - 18-01-2027: proyecto definitivo para reubicar la piscina PLS N° 1 (hallazgo 6).
+  - 21-01-2027: información pública del DS 4/2023 (hallazgo 1), sigue abierta.
+- **Boletín por correo no enviado.** El conector de Microsoft 365 solo tiene permisos de lectura; falta `Mail.Send`, que debe otorgar un administrador. Slack tampoco está disponible. El resumen se envía como notificación de la rutina.
+
+## Sin novedades (ejecución del 25-12-2026, feriado)
 
 - **Diario Oficial:** sin normas ambientales aplicables a clientes *encontradas*. Solo apareció indexada la edición 44.632-B del 24-12 (ver descartados). Las del 19, 21, 22 y 23-12 y la edición ordinaria del 24-12 no aparecen, por lo que **no se puede afirmar que no haya novedades**.
 - **SNIFA** (instrucciones generales, programas de fiscalización): sin publicaciones nuevas encontradas.
@@ -517,12 +574,12 @@ Nota: Hallazgos marcados como 'De interés' con duda de aplicabilidad requieren 
 
 ## Resumen de la semana
 
-*(actualizado al 25-12-2026)*
+*(actualizado al 26-12-2026)*
 
 - Total Aplicable: 0
-- Total De interés: 17
-- Pendientes de validación por el Jefe de Gestión Ambiental: 17
-  - Alta prioridad: hallazgos 2, 3, 4, 5, 10, 11, 14 y 15 (Los Bronces, cuenca San Francisco-Mapocho)
+- Total De interés: 18
+- Pendientes de validación por el Jefe de Gestión Ambiental: 18
+  - Alta prioridad: hallazgos 2, 3, 4, 5, 10, 11, 14, 15 y 18 (Los Bronces, cuenca San Francisco-Mapocho)
   - Con plazo: hallazgo 1 (observaciones hasta el 21-01-2027) y hallazgo 6 (cuatro exigencias incumplidas al 22-12-2026; la quinta vence el 18-01-2027)
   - Con duda de aplicabilidad: hallazgos 7 (faenas en altura) y 9 (faenas en Atacama)
   - Sin urgencia: hallazgos 8 (cargos a Cugat), 12 (cargos a Las Salinas), 13 (oficios de Contraloría), 16 (multa a Movitex) y 17 (cargos por tranque en Casablanca)
