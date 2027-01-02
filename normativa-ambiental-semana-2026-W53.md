@@ -1,10 +1,10 @@
-Archivo de esta semana: https://github.com/darioEVA/normativa-ambiental-zarey/blob/claude/awesome-franklin-jjp2ha/normativa-ambiental-semana-2026-W53.md
+Archivo de esta semana: https://github.com/darioEVA/normativa-ambiental-zarey/blob/claude/awesome-franklin-lyydb0/normativa-ambiental-semana-2026-W53.md
 
 # Revisión de normativa ambiental — ZP-027 — Semana 2026-W53 (28 de diciembre de 2026 al 3 de enero de 2027)
 
 Archivo semanal acumulativo, creado el lunes 28-12-2026 (inicio de semana). La revisión se hace según el procedimiento ZP-027 "Servicio de Identificación de Normativa Aplicable a Clientes", ámbito ambiental.
 
-> Nota de rama: el archivo está en la rama de trabajo `claude/awesome-franklin-jjp2ha`, no en `main`. El link de arriba apunta a esa rama. Si se fusiona a `main`, el link pasa a ser `.../blob/main/normativa-ambiental-semana-2026-W53.md`.
+> Nota de rama: el archivo está en la rama de trabajo `claude/awesome-franklin-lyydb0`, no en `main`. El link de arriba apunta a esa rama. Si se fusiona a `main`, el link pasa a ser `.../blob/main/normativa-ambiental-semana-2026-W53.md`.
 
 ## Tabla resumen acumulada de la semana
 
@@ -24,6 +24,7 @@ Archivo semanal acumulativo, creado el lunes 28-12-2026 (inicio de semana). La r
 | Diciembre | 30 | Formulación de cargos | Rol D-323-2026 | Superintendencia del Medio Ambiente | https://portal.sma.gob.cl/index.php/sma-formula-cuatro-cargos-contra-parque-fotovoltaico-gran-teno-en-el-maule-por-afectacion-de-sitio-de-relocalizacion-de-fauna-y-riesgos-a-avifauna/ | Fuente fija | Interés |
 | Diciembre | 16 | Proyecto de Ley | Boletín 16.552-12 | Cámara de Diputadas y Diputados | https://www.theclinic.cl/2026/12/30/falta-foto-reforma-ambiental-avanza-en-hacienda-que-cambia-en-la-ley-y-por-que-genera-debate | Ronda transversal | Interés |
 | Diciembre | 31 | Decreto Supremo | 31/2024 | Ministerio del Medio Ambiente | https://veredictum.cl/diario-oficial-2026-12-31/ | Fuente fija | Interés |
+| Enero | 2 | Resolución Exenta | 3.763 | Dirección General de Aguas | https://veredictum.cl/diario-oficial-2027-01-02/ | Fuente fija | Interés |
 
 ## Detalle de hallazgos
 
@@ -359,6 +360,35 @@ Archivo semanal acumulativo, creado el lunes 28-12-2026 (inicio de semana). La r
 - **Paralización de Los Bronces (W52, hallazgo 19):** sin cambios; sigue hasta el 15-01-2027. Tampoco se encontró un levantamiento de la clausura de SERNAGEOMIN.
 - **Reforma a la evaluación ambiental (hallazgo 13):** la Cámara confirma en su sitio la aprobación de la Comisión de Hacienda. Incluye un procedimiento simplificado de EAE que dependería de otro reglamento posterior, distinto del hallazgo 14.
 
+### Ejecución del sábado 02-01-2027 (ventana revisada: 30 de diciembre de 2026 al 2 de enero de 2027)
+
+> Se encontró una norma nueva, de la edición de hoy del Diario Oficial. No se pudo revisar el contenido completo de las ediciones del 30-12, 31-12 y 02-01 (ver incidencias).
+
+#### 15. DGA — Res. Exenta N° 3.763: nueva metodología del caudal disponible para dilución en descargas a cauces
+
+- **Tipo de norma:** Resolución Exenta
+- **N° de norma:** 3.763. No se encontró la fecha de dictación ni el CVE.
+- **Ministerio/Servicio:** Ministerio de Obras Públicas, Dirección General de Aguas
+- **Fecha de publicación:** 02-01-2027, Diario Oficial, según Veredictum
+- **Link:** https://veredictum.cl/diario-oficial-2027-01-02/ (prensa jurídica; no se encontró el enlace oficial)
+- **Origen:** Fuente fija (Diario Oficial / DGA)
+- **Contenido:**
+  - **Qué establece:** aprueba la Minuta N° 27/2026, que actualiza la Minuta N° 35/2025. Fija los criterios para tramitar las solicitudes y calcular el caudal disponible para dilución en cauces naturales, en el marco del DS N° 90/2000 (descargas a aguas superficiales) y del DS N° 46/2002 (descargas a aguas subterráneas).
+  - **Por qué importa:** ese caudal se usa para calcular la tasa de dilución del DS N° 90/2000, de la que dependen los límites de quienes descargan a un río con capacidad de dilución. **No se encontró qué cambia respecto de la minuta anterior**, ni si el nuevo cálculo resulta más o menos exigente.
+  - **Alcance:** por la materia, titulares que descargan residuos líquidos a cauces naturales y piden, o ya tienen, una determinación de caudal de dilución. El alcance exacto debe confirmarse en el texto.
+  - **Excepciones:** no se encontraron.
+  - **Vigencia:** no se encontró la fecha de entrada en vigencia ni si afecta a las determinaciones ya otorgadas. El proyecto de nueva norma de descargas líquidas preveía mantener las determinaciones previas, pero ese texto no está vigente y no permite concluirlo.
+  - **Obligación de reporte/plazo:** ninguna identificada en la fuente disponible.
+- **Clasificación:** De interés, con duda de aplicabilidad. **Podría ser Aplicable** a clientes que descargan a ríos o esteros usando capacidad de dilución. Conviene identificar qué clientes tienen una determinación de la DGA o una solicitud en trámite.
+- **Verificación cruzada:** las búsquedas dirigidas al sitio de la DGA y a la prensa no encontraron la resolución. Documentos oficiales anteriores (Manual de la Res. DGA N° 1.752/2023) sí confirman que la DGA determina este caudal mediante una minuta. Sin discrepancias.
+- **Confianza:** **Baja — requiere verificación manual prioritaria.** Hay una sola fuente, no oficial, y no se pudo leer el texto.
+
+### Actualizaciones del 02-01-2027 a actos ya registrados
+
+- **Alerta sanitaria de la Región Metropolitana (W52, hallazgo 5) — ALTA PRIORIDAD DE VALIDACIÓN:** sigue vigente según el balance del Gobierno del 01-01 (Duplos, Cooperativa). **Discrepancia sobre el término:** Diario Frutícola indica que durará hasta los primeros días de febrero de 2027, con posible extensión; antes la prensa hablaba de 10 días. No se encontró el decreto. También sigue vigente la emergencia agrícola.
+- **Los Bronces (W52, hallazgos 10 y 19):** la paralización de la SMA sigue hasta el 15-01-2027. El Gobierno elevó a 30 las medidas exigidas a Anglo American: 18 están cumplidas y 12 pendientes (DF, BioBioChile, Cooperativa). También ordenó subir la extracción del tranque Pérez Caldera de unos 30 a 100 litros por segundo. No se encontró una resolución con esas medidas ni un levantamiento de la clausura de SERNAGEOMIN.
+- **Metas de aceites lubricantes (DS N° 47/2023):** parte de la prensa aún las da por vigentes desde el 01-01-2027. Se mantiene lo registrado ayer: el Segundo Tribunal Ambiental anuló el decreto.
+
 ### Actualización de actos registrados en la semana W52 (caso Los Bronces) — al 28-12-2026
 
 > Son actos ya registrados, por lo que no generan filas nuevas. Los números corresponden al archivo de la W52.
@@ -517,11 +547,41 @@ Archivo semanal acumulativo, creado el lunes 28-12-2026 (inicio de semana). La r
 - **Revisión manual recomendada:** Diario Oficial del 19 al 31-12-2026, empezando por las ediciones del 24, 28, 29 y 31-12.
 - **Boletín por correo no enviado.** El conector de Microsoft 365 solo tiene permisos de lectura; falta `Mail.Send`, que debe otorgar un administrador. Slack tampoco está disponible. El resumen se envía como notificación de la rutina.
 
+## Sin novedades hoy en: (ejecución del 02-01-2027)
+
+"Sin publicaciones nuevas" significa que la búsqueda web no encontró ninguna; no se pudo entrar a los sitios.
+
+- **Diario Oficial:** de la edición de hoy solo se encontró el hallazgo 15; de la del 30-12, nada. **No se puede afirmar que no haya más novedades.**
+- **SMA** (portal, sanciones, procedimientos sancionatorios): sin publicaciones nuevas. Lo más reciente es del 30-12 y ya está registrado.
+- **SNIFA** (instrucciones generales, programas de fiscalización): sin publicaciones nuevas. Los programas 2027 aún no aparecen; los de 2026 se publicaron el 09-01-2026.
+- **RETC** (noticias, reportes): sin publicaciones nuevas.
+- **MMA** (noticias): sin normas nuevas.
+- **SERNAGEOMIN:** sin resoluciones nuevas, tampoco sobre cierre de faenas o relaves.
+- **DGA:** sin otras resoluciones ni decretos de escasez hídrica, aparte del hallazgo 15.
+- **Contraloría:** sin dictámenes nuevos fechados en la ventana.
+- **Calidad del aire** (Concón, Quintero, Puchuncaví, Catemu): sin episodios ni alertas encontrados.
+- **Ronda transversal:** sin hallazgos nuevos.
+- **Fuentes semanales y mensuales:** no corresponden hoy. Ambas tocan el lunes 04-01-2027, primer día hábil de enero.
+
+**Descartados o en seguimiento:**
+
+- **Restricciones del Coordinador Eléctrico (Minuta DAOP N° 04/2026):** desde el 05-01-2027 permiten limitar la operación de plantas renovables y baterías al norte de Los Vilos. Es materia eléctrica, no ambiental.
+- **Contrato de litio en el Salar de Ollagüe (Contraloría, N° OF245199N26):** objeta un decreto sobre un contrato particular por razones económicas, y no se pudo fechar en la ventana.
+- **Decreto de metas de baterías (Ley REP):** el plazo para elaborarlo vence el 29-01-2027 (Res. Exenta N° 4.225/2026). Queda en seguimiento.
+- **Estrategia Climática de Largo Plazo:** no se encontró su aprobación. Queda en seguimiento.
+- **Ley N° 21.850 (publicada el 17-10-2026):** las semanas anteriores recomendaron evaluar su registro retroactivo como Aplicable a titulares con RCA. Lo que empieza el 01-01-2027, según la prensa jurídica, es un régimen de invariabilidad tributaria para inversiones de al menos USD 50 millones, no una obligación ambiental.
+
+## Incidencias de la ejecución del 02-01-2027
+
+- **Acceso directo no disponible:** la red del entorno rechazó el Diario Oficial, la SMA, el MMA, Veredictum y el sitio de control google.com. Es una restricción de red y **no equivale a ausencia de novedades**. Hay que habilitar `www.diariooficial.interior.gob.cl` y los demás dominios en la configuración de red. Los hallazgos se basan en extractos de búsqueda web, no en los documentos completos.
+- **Revisión manual recomendada:** Diario Oficial del 19-12-2026 al 02-01-2027, empezando por la edición de hoy (Res. Exenta DGA N° 3.763).
+- **Boletín por correo no enviado.** El conector de Microsoft 365 solo tiene permisos de lectura; falta `Mail.Send`, que debe otorgar un administrador. Slack tampoco está disponible. El resumen se envía como notificación de la rutina.
+
 ## Vencimientos próximos
 
 | Fecha | Qué vence | Registro |
 |---|---|---|
-| Sin fecha oficial | Alerta sanitaria de la Región Metropolitana; seguía vigente el 28-12 | W52, hallazgo 5 |
+| Sin fecha oficial | Alerta sanitaria de la Región Metropolitana; seguía vigente el 01-01, y una fuente de prensa sitúa su término a comienzos de febrero | W52, hallazgo 5 |
 | En torno al 30-12-2026 | Información pública de Predio Los Nogales y Reserva Marina La Puntilla: fecha estimada ya cumplida, cierre sin confirmar | W51, hallazgos 4 y 7 |
 | 31-12-2026 | Declaración REP de productos introducidos al mercado en 2025 (Res. Exenta 6.792): **Plazo cerrado el 31-12-2026** | W51, hallazgo 8 |
 | 13-01-2027 | Consulta ciudadana de los lagos nor-patagónicos | W50, hallazgo 6 |
@@ -540,17 +600,17 @@ Nota: Hallazgos marcados como 'De interés' con duda de aplicabilidad requieren 
 
 ## Resumen de la semana
 
-*(actualizado al 01-01-2027)*
+*(actualizado al 02-01-2027)*
 
 - Total Aplicable: 0
-- Total De interés: 14
-- Pendientes de validación por el Jefe de Gestión Ambiental: 14
+- Total De interés: 15
+- Pendientes de validación por el Jefe de Gestión Ambiental: 15
   - Alcance general: hallazgos 3 (reforma a la SMA) y 13 (reforma a la evaluación ambiental)
   - Efecto indirecto, por planes y usos de suelo: hallazgo 14 (nuevo reglamento de EAE)
   - Clientes mineros: hallazgos 1 (informe climático y revisión de RCA), 4 (metas de neumáticos) y 11 (Atacama Minerals)
   - **Alta prioridad:** hallazgo 7 (nuevas medidas a Los Bronces)
-  - Clientes con RCA o descargas líquidas: hallazgos 8 (Camanchaca), 9 (Cabilfrut y Trusal) y 12 (Gran Teno)
+  - Clientes con RCA o descargas líquidas: hallazgos 8 (Camanchaca), 9 (Cabilfrut y Trusal), 12 (Gran Teno) y 15 (metodología de caudal de dilución, posible Aplicable)
   - Clientes que importan o fabrican sustancias peligrosas: hallazgo 10 (listado del DS N° 57/2019)
   - Clientes que introducen productos envasados al mercado: hallazgo 5 (metas de envases y embalajes)
   - Con duda de aplicabilidad: hallazgos 2 (indemnización a regantes) y 6 (Santuario Meullín-Puye)
-- Hallazgos con Confianza Baja: 1 (hallazgo 5, requiere verificación manual prioritaria)
+- Hallazgos con Confianza Baja: 2 (hallazgos 5 y 15, requieren verificación manual prioritaria)
